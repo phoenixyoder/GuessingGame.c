@@ -151,38 +151,3 @@ int main() {
 
 	return 0;
 }
-
-//file reading starts here...
-// //#include <stdio.h>
-//#include <stdlib.h>
-//
-//struct person
-//{
-//	char fname[20];
-//	char lname[20];
-//	int id;
-//};
-//
-//int main() {
-//	FILE* fp = fopen("C:\\Users\\'Phoenix Yoder'\\Documents\\CollegeV2\\Sem3\\A5file.txt");
-//	FILE* fp = NULL;
-//
-//	if (fp == NULL) {
-//		fprintf("Error opening file\n");
-//		exit(1);
-//	}
-//
-//	struct person s1 = { "Jack", "Black", 5 };
-//
-//	size_t num = fwrite(&s1, sizeof(struct person), 1, fp);
-//	if (num == 1)
-//		printf("struct written successfully\n");
-//	else
-//		printf("error writing to file!\n");
-//
-//
-//	fclose( fp );
-//	return 0;
-//	//should output 44
-//}
-// file reading ends here...
